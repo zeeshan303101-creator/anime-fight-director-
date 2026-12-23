@@ -6,35 +6,35 @@ Google Antigravity.
 
 ![Demo](demo.gif)
 
-> **Demo ke baare me saaf baat:** Ye demo video Antigravity me Blender ka
-> istemal karke aur bahut saari skills ka use karke banaya gaya hai. Wo skills
-> pehle se maujood open-source repositories se aati hain — un sab ko aapko
-> apne Antigravity me download/install karna padega, tabhi aisa video banega.
-> Skills ki ginti 3,900 se zyada hai, lagbhag 3,913 ke aas-paas. Sirf ye ek
-> skill install karne se video apne aap nahi banega; rendering ke liye Blender
-> ya koi aur video tool bhi lagega.
+> **About the demo, stated clearly:** This demo video was made in Antigravity
+> using Blender together with a large number of skills. Those skills come from
+> existing open-source repositories — you will need to download and install
+> them in your own Antigravity setup before a video like this can be made.
+> The skill count is more than 3,900, around 3,913. Installing this one skill
+> alone will not render a video by itself; you also need Blender or another
+> video/rendering tool.
 
-## Ye skill kya karti hai
+## What this skill does
 
-Teen kaam:
-1. **Difference analysis** — bana hua clip reference se kitna milta hai, kahan alag hai
-2. **Nayi fight ki planning** — fight ko chhote clips/shots me todna, har shot ka prompt
-3. **Continuation** — pichhle clip ke aakhiri frame se agla shot shuru karna, continuity lock ke saath
+Three things:
+1. **Difference analysis** — how closely a finished clip matches the reference, and where it differs
+2. **New fight planning** — breaking a fight into short clips/shots, with a prompt for every shot
+3. **Continuation** — starting the next shot from the last frame of the previous clip, with a continuity lock
 
-Sach: ye skill khud video nahi banati. Rendering ke liye alag tool lagega
-(Muse Video, Colab Wan 2.2, ya koi aur video model). Skill us tool ko sahi
-plan aur prompt deti hai.
+Honest note: this skill does not make video by itself. Rendering needs a
+separate tool (Muse Video, Colab Wan 2.2, Blender, or another video model).
+The skill gives that tool the right plan and prompts.
 
 ## Install
 
-1. ZIP download karke kholo
-2. `anime-fight-director` folder ko apne project ke `.agents/skills/` me copy karo
-   (sab projects ke liye `~/.gemini/config/skills/`)
-3. Check karo ki `SKILL.md` seedha skill folder ke andar hai
+1. Download and unzip the ZIP
+2. Copy the `anime-fight-director` folder into your project's `.agents/skills/`
+   (for all projects, use `~/.gemini/config/skills/`)
+3. Make sure `SKILL.md` sits directly inside the skill folder
 
-## Pehla scene try karo
+## Try your first scene
 
-Antigravity me nayi conversation kholo aur ye paste karo:
+Open a new conversation in Antigravity and paste:
 
 ```
 /anime-fight-director Plan a 10-second duel on a salt pier. A courier with a
@@ -42,33 +42,20 @@ hooked staff must get past a guard. Show the fighters swapping sides. Use
 sound effects only. Save the shot sheet.
 ```
 
-## Hinglish angle (alag baat)
+## Why it is different
 
-Baaki fight skills English me hain aur aksar paid credits maangti hain.
-Ye wali Hinglish me samjhati hai, free tools (Muse Video / Colab Wan) par
-chalti hai, aur dialogue-free brutal anime fight ke liye bani hai —
-continuity lock (kapde, baal, form, chot) aur quality checklist ke saath.
+Most fight skills are English-only and often need paid credits. This one
+explains in Hinglish, works with free tools (Muse Video / Colab Wan /
+Blender), and is built for dialogue-free brutal anime fights — with a
+continuity lock (clothes, hair, form, injuries) and a quality checklist.
 
 ## License
 
-MIT — free use karo, badlo, baanto. Bas license note rehne do.
-
----
-
-## Repo description (GitHub par ye likhna hai)
-
-Open-source Antigravity skill that turns an anime fight idea into a shot list
-with impact timing, camera moves, sound cues and ready prompts. Hinglish-friendly,
-works with free video tools.
-
-## Topics / tags
-
-antigravity, ai-agents, agent-skills, anime, ai-video, prompt-engineering,
-fight-choreography, open-source, hinglish, video-generation
+MIT — use it, change it, share it freely. Just keep the license note.
 
 ## Roadmap
 
-- v1: shot list, prompts, continuity lock, quality checklist (ye launch hai)
-- v2: video engine jodna (abhi nahi, pehle v1 launch)
-
-- v2 idea (Znshami): Muse video generation tool ko skill me jodna, taaki shot sheet se seedha clip bane.
+- v1: shot list, prompts, continuity lock, quality checklist (this launch)
+- v2: connect a video engine (not yet — v1 first)
+- v2 idea: connect a video generation tool to the skill so a shot sheet can
+  become a clip directly.
