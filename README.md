@@ -6,6 +6,14 @@ Google Antigravity.
 
 ![Demo](demo.gif)
 
+> **Demo ke baare me saaf baat:** Ye demo video Antigravity me Blender ka
+> istemal karke aur bahut saari skills ka use karke banaya gaya hai. Wo skills
+> pehle se maujood open-source repositories se aati hain — un sab ko aapko
+> apne Antigravity me download/install karna padega, tabhi aisa video banega.
+> Skills ki ginti 3,900 se zyada hai, lagbhag 3,913 ke aas-paas. Sirf ye ek
+> skill install karne se video apne aap nahi banega; rendering ke liye Blender
+> ya koi aur video tool bhi lagega.
+
 ## Ye skill kya karti hai
 
 Teen kaam:
