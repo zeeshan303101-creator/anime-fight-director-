@@ -1,19 +1,20 @@
-# Demo aur test ka plan
+# Demo and test plan
 
-## Antigravity me install karke test
+## Install in Antigravity and test
 
-1. Site se ZIP download karo (15 KB)
-2. ZIP kholo, `anime-fight-director` folder nikalo
-3. Folder ko project ke `.agents/skills/` me copy karo
-   (ya sab projects ke liye `~/.gemini/config/skills/`)
-4. Antigravity me nayi conversation kholo
-5. `/anime-fight-director` wala example prompt paste karo
-6. Check karo: shot sheet bani? Har shot me timing, camera, sound, prompt hai?
-7. Ek chhoti fight apni pasand ki bhi try karo, phir quality checklist se jaancho
+1. Download the ZIP
+2. Unzip it and take out the `anime-fight-director` folder
+3. Copy the folder into your project's `.agents/skills/`
+   (or `~/.gemini/config/skills/` for all projects)
+4. Open a new conversation in Antigravity
+5. Paste the `/anime-fight-director` example prompt
+6. Check: did a shot sheet come out? Does every shot have timing, camera, sound and a prompt?
+7. Try a small fight of your own choice too, then check it with the quality checklist
 
-## Demo video / GIF me kya dikhana hai
+## About the demo video
 
-- 10 second ka sample duel, shot by shot (6 shots, 3 bade impacts)
-- Pehle shot sheet dikhao, phir bana hua clip
-- Aakhir me ek line: "Skill plan deti hai, video free tool se banta hai"
-- GIF README ki pehli screen par lagega, yahi sabse zyada stars laata hai
+The demo was made in Antigravity using Blender together with a large number
+of skills from existing open-source repositories — more than 3,900, around
+3,913. You will need to download and install those skills in your own
+Antigravity setup before a video like this can be made. This one skill alone
+does not render video; Blender or another rendering tool is also required.

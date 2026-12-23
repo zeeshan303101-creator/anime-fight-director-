@@ -5,69 +5,70 @@ description: Direct anime-style fight scenes for AI video generation. Breaks a f
 
 # Anime Fight Director
 
-## Sach pehle (honest limit)
+## The honest limit first
 
-Ye skill khud video nahi banati. Video banane ke liye generation tool lagega
-(Muse Video, Colab Wan 2.2, ya koi aur video model). Ye skill us tool ko
-sahi plan aur ready prompt degi, taaki fight waisa bane jaisa socha tha.
+This skill does not make video by itself. Rendering needs a generation or
+rendering tool (Muse Video, Colab Wan 2.2, Blender, or another video model).
+The skill gives that tool the right plan and ready prompts, so the fight
+comes out the way it was imagined.
 
-## Kab use karein
+## When to use it
 
-- User anime fight video banana chahta hai
-- Fight ka scene/clip prompt chahiye
-- Bana hua clip reference se kitna milta hai, ye check karna hai
+- The user wants to make an anime fight video
+- A fight scene/clip prompt is needed
+- A finished clip needs checking against a reference
 
-## Tareeka
+## Method
 
-### 1. Character lock (sabse pehle)
-Har fighter ke liye ek fixed sheet likho aur har clip me wahi dohrao:
-- Baal (rang, style), kapde (rang, design), form/power-up state
-- Chot/khoon/mitti ki haalat — clip dar clip aage badhe, reset na ho
-- Hathiyaar/aura ka rang
+### 1. Character lock (first of all)
+Write one fixed sheet per fighter and repeat it in every clip:
+- Hair (colour, style), clothes (colour, design), form/power-up state
+- Injuries/blood/dirt state — it advances clip by clip, never resets
+- Weapon/aura colour
 
-### 2. Fight ko chhote clips me todo
-- Ek clip = ek action beat (hamla, bachaav, takkar, girna, uthna)
-- Clip 5–10 second ka rakho; lamba clip = chehra/haath bigadta hai
-- Har clip ka pehla frame pichhle clip ke aakhiri frame se mile
+### 2. Break the fight into short clips
+- One clip = one action beat (attack, defence, clash, fall, rise)
+- Keep clips 5–10 seconds; longer clips distort faces and hands
+- Each clip's first frame should match the previous clip's last frame
 
-### 3. Har clip ka ready prompt
-Har prompt me ye sab ho:
-- Shot size (wide / medium / close-up) aur camera move (ek hi move)
-- Action ek line me, saaf: kaun, kya, kis par
-- Speed lines, impact frame (takkar par ek safed/kala flash frame), hawa/dhool
-- Background lock (wahi jagah, wahi roshni)
+### 3. A ready prompt for every clip
+Every prompt must include:
+- Shot size (wide / medium / close-up) and camera move (only one move)
+- The action in one clear line: who does what, to whom
+- Speed lines, an impact frame (one white/black flash frame on clash), wind/dust
+- Background lock (same place, same light)
 - Negative: no extra limbs, no face change, no costume change, no text
 
-### 4. Camera ke niyam
-- Badi takkar = wide shot, phir close-up reaction
-- Tez hamla = side tracking ya low angle
-- Har 2–3 clip ke baad ek saans wala pal (reaction, khamoshi) — warna fight thak jati hai
-- Dialogue-free fight ho to awaaz sirf takkar, hawa, saans, music
+### 4. Camera rules
+- Big clash = wide shot, then a close-up reaction
+- Fast attack = side tracking or low angle
+- After every 2–3 clips, one breathing moment (reaction, silence) — otherwise the fight gets tiring
+- For a dialogue-free fight, sound is only impacts, wind, breath, music
 
-### 5. Quality checklist (clip banne ke baad)
-- Chehra aur kapde pichhle clip jaise hain?
-- Haath-pair sahi hain, extra to nahi?
-- Takkar ka asar dikha (dhool, hilna, reaction)?
-- Background wahi hai?
-- Reference se pacing milti hai?
-Jo fail ho, sirf wahi clip dobara banao, poori fight nahi.
+### 5. Quality checklist (after the clip is made)
+- Are the face and clothes the same as the previous clip?
+- Are hands and feet correct, with nothing extra?
+- Is the impact visible (dust, shake, reaction)?
+- Is the background the same?
+- Does the pacing match the reference?
+Remake only the clip that fails, not the whole fight.
 
-## Pehle se maujood skills (prior art) aur is skill ka alag angle
+## Existing skills (prior art) and this skill's different angle
 
-GitHub par aisi skills pehle se hain, isliye kisi ki skill copy mat karo:
-- pixelab-ch/higgsfield-skills — anime-action aur fight-scenes (Higgsfield credits lagte hain)
-- AndyWolfZwei/awesome-kling-4.5-prompts — Kling prompt director, Antigravity me install hoti hai
+Similar skills already exist on GitHub, so never copy anyone's skill:
+- pixelab-ch/higgsfield-skills — anime-action and fight-scenes (needs Higgsfield credits)
+- AndyWolfZwei/awesome-kling-4.5-prompts — Kling prompt director, installs in Antigravity
 - zysilm/ai-video-producer-skill — Wan 2.2 + ComfyUI local
 - itsmesujan/universal-ai-filmmaker — anime mode + action choreography references
-- lazyboy1234/anime-edit — footage edit, generation nahi
+- lazyboy1234/anime-edit — footage editing, not generation
 
-Is skill ka alag angle: Hinglish me samjhane wali, free tools (Muse Video /
-Colab Wan) par chalne wali, dialogue-free brutal anime fight ke liye
-continuity-lock aur quality checklist wali.
+This skill's different angle: it explains in Hinglish, works with free tools
+(Muse Video / Colab Wan / Blender), and is built for dialogue-free brutal
+anime fights with a continuity lock and quality checklist.
 
 ## Output format
 
 1. Character lock sheet
-2. Clip list (number, beat, samay)
-3. Har clip ka ready prompt (copy-paste wala)
+2. Clip list (number, beat, duration)
+3. A ready prompt for every clip (copy-paste ready)
 4. Quality checklist
