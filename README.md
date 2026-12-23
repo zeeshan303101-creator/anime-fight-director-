@@ -4,7 +4,7 @@ Turn a fight idea into a shot list with precise impact timing, camera moves,
 sound cues and a ready prompt for every cut. An open-source skill for
 Google Antigravity.
 
-[DEMO VIDEO / GIF YAHAN — 10 second sample duel ka render]
+![Demo](demo.gif)
 
 ## Ye skill kya karti hai
 
